@@ -47,6 +47,16 @@ Ouvrir ensuite **http://127.0.0.1:8787** (le port se change : `node serve.mjs 87
 - **Aucune publication** : la station prépare et contrôle, elle ne publie rien.
 - **Aucun délai de livraison promis** : seule la mention « Livraison offerte » est reprise.
 
+## Direction Archive — essais (16/12/2026)
+
+Une mise en page expérimentale est accessible avec `?direction=archive` (par exemple `http://127.0.0.1:8787/?direction=archive`). **La mise en page classique reste le défaut** ; l’interface, les contrôles et l’export ne changent pas.
+
+- **Ouverture — L’Affiche** : filet de tête, index de série, grand produit, titre à gauche.
+- **Détail — La Planche** : macro de broderie et colonne de faits alignée sur filets (`FIL`, `MOTIF`, `PLACEMENT`).
+- **Prix — L’Étiquette** : étiquette suspendue au filet de tête par un fil et un œillet, un seul `Lien en bio`, toujours « Livraison offerte ».
+- `node tools/render_archive_samples.mjs` produit les deux séries d’essai (City hoodie gris chiné fil noir et Signature noir fil or) en Post, Story et Carré ; les planches et les PNG sont dans `essais-layout/`.
+- Les mentions de ce mode prennent les libellés coloris du **site** (« Gris chiné », « Noir »). Les 2 fiches Night Shift Club brodées noir et les accessoires ne sont pas encore intégrés à l’inventaire ; ils restent à traiter au déploiement.
+
 ## Fichiers
 
 | Fichier | Rôle |
