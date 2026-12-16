@@ -1,0 +1,8 @@
+# Captures et rapports générés localement
+/shots/
+/tools/*_report.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+node_modules/

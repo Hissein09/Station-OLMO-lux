@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Station OLMO lux — production de visuels</title>
+  <meta name="description" content="Station de production des visuels OLMO lux : visuels Gelato d’origine, contrat de marque, préflight et export PNG. Conçu par Altinum.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d1d1b'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23c5a647' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="city">
+  <a class="skip" href="#poste">Aller au poste de commande</a>
+
+  <header class="topbar">
+    <div class="topbar-in">
+      <div class="brand" aria-label="OLMO lux">
+        <span class="wordmark"><span class="wm-olmo">OLMO</span><span class="wm-lux">lux</span></span>
+        <span class="brand-div" aria-hidden="true"></span>
+        <span class="brand-sub">Station de production</span>
+      </div>
+      <p class="top-note">Charte OLMO lux · juillet 2026</p>
+    </div>
+  </header>
+
+  <main class="station">
+    <section class="workbench" aria-labelledby="preview-title">
+      <div class="wb-head">
+        <div>
+          <p class="kicker">Aperçu</p>
+          <h1 id="preview-title">Hoodie City Club, fil noir</h1>
+        </div>
+        <p class="wb-meta" id="preview-meta">City Club · Ouverture · 1080 × 1350 px</p>
+      </div>
+
+      <div class="stage" id="stage" data-format="post">
+        <canvas id="canvas" width="1080" height="1350" role="img" aria-label="Aperçu du visuel"></canvas>
+        <div class="stage-loading" id="loading" hidden>Rendu en cours</div>
+        <p class="stage-error" id="stage-error" hidden></p>
+      </div>
+
+      <div class="wb-actions">
+        <p class="wb-spec" id="export-spec">PNG · 1080 × 1350 px</p>
+        <button type="button" class="cta" id="export-btn" disabled>Exporter le PNG</button>
+      </div>
+
+      <section class="preflight" aria-labelledby="pf-title">
+        <div class="pf-head">
+          <p class="kicker" id="pf-title">Contrôle avant sortie</p>
+          <span class="pf-status" id="pf-status" role="status" aria-live="polite"></span>
+        </div>
+        <ul class="checks" id="pf-list"></ul>
+      </section>
+    </section>
+
+    <section class="poste" id="poste" aria-labelledby="poste-title">
+      <p class="kicker">Le poste</p>
+      <h2 id="poste-title">Composer un visuel</h2>
+
+      <form id="poste-form" autocomplete="off" novalidate>
+        <fieldset class="step">
+          <legend><span class="step-n">01</span> Collection</legend>
+          <div class="seg" id="opt-collection" role="group" aria-label="Collection"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">02</span> Pièce</legend>
+          <div class="seg" id="opt-product" role="group" aria-label="Pièce"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">03</span> Coloris <span class="legend-note" id="color-note"></span></legend>
+          <div class="chips" id="opt-color" role="group" aria-label="Coloris et fil"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">04</span> Gabarit</legend>
+          <div class="seg" id="opt-template" role="group" aria-label="Gabarit"></div>
+          <p class="step-hint" id="template-hint"></p>
+        </fieldset>
+
+        <fieldset class="step" id="step-view">
+          <legend><span class="step-n">05</span> Vue</legend>
+          <div class="options-grid" id="opt-view" role="group" aria-label="Vue"></div>
+          <p class="step-hint" id="view-hint"></p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">06</span> Format</legend>
+          <div class="seg" id="opt-format" role="group" aria-label="Format"></div>
+        </fieldset>
+
+        <fieldset class="step" id="step-copy">
+          <legend>
+            <span class="step-n">07</span> Titre
+            <span class="legend-note" id="word-count">0 / 6 mots</span>
+          </legend>
+          <label class="sr-only" for="copy-input">Titre inscrit sur le visuel</label>
+          <input type="text" id="copy-input" maxlength="80" spellcheck="false" placeholder="Un titre, six mots au plus.">
+          <div class="copy-row" id="copy-row">
+            <div class="copy-suggest" id="copy-suggest"></div>
+          </div>
+          <p class="copy-prix" id="copy-prix" hidden>La carte prix est verrouillée : Hoodie 69 €, Sweat 59 €, Livraison offerte, Lien en bio.</p>
+        </fieldset>
+      </form>
+
+      <section class="journal" aria-labelledby="journal-title">
+        <p class="kicker">Journal de production</p>
+        <h3 id="journal-title">Dernières sorties</h3>
+        <ol class="journal-list" id="journal-list"></ol>
+        <p class="mini" id="journal-empty">Aucune sortie pour l’instant. Chaque PNG exporté s’inscrit ici.</p>
+      </section>
+    </section>
+
+    <aside class="contract" aria-labelledby="contract-title">
+      <details class="contract-details" open>
+        <summary class="contract-summary">
+          <span class="kicker">Le contrat</span>
+          <span class="summary-title">Ce qui ne se négocie pas.</span>
+        </summary>
+        <div class="contract-body">
+          <p class="kicker contract-kicker">Le contrat</p>
+          <h2 id="contract-title">Ce qui ne se négocie pas.</h2>
+          <ol class="rules" id="rules"></ol>
+
+          <section class="contract-block blk-palette" aria-labelledby="palette-title">
+            <p class="kicker" id="palette-title">Palette</p>
+            <ul class="palette" id="palette"></ul>
+            <p class="mini">L’or n’est jamais un texte sur fond clair. Le terra ne va jamais sur fond sombre.</p>
+          </section>
+
+          <section class="contract-block blk-type" aria-labelledby="type-title">
+            <p class="kicker" id="type-title">Typographies</p>
+            <dl class="type-list">
+              <div>
+                <dt>Gilda Display</dt>
+                <dd class="type-sample gilda">L’infini à fleur de peau</dd>
+                <dd class="type-note">Titres · graisse 400 uniquement</dd>
+              </div>
+              <div>
+                <dt>Cinzel</dt>
+                <dd class="type-sample cinzel">City Club</dd>
+                <dd class="type-note">Sur-titres, étiquettes, boutons</dd>
+              </div>
+              <div>
+                <dt>Lora</dt>
+                <dd class="type-sample lora-italic">Brodé, pas imprimé.</dd>
+                <dd class="type-note">Texte courant et signatures</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="contract-block blk-bans" aria-labelledby="bans-title">
+            <p class="kicker" id="bans-title">Interdits</p>
+            <ul class="bans" id="bans"></ul>
+          </section>
+
+          <p class="inventory-note" id="inventory-note"></p>
+        </div>
+      </details>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>Station OLMO lux · Conçu par <span class="footer-brand">Altinum</span></p>
+    <p>Sources : mockups Gelato du dossier OLMO lux, charte graphique juillet 2026.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

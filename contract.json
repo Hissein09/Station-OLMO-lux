@@ -1,0 +1,253 @@
+{
+  "brand": {
+    "name": "OLMO lux",
+    "slogan": "L'infini à fleur de peau",
+    "charte": "Juillet 2026"
+  },
+  "palette": [
+    {
+      "name": "noir",
+      "hex": "#1d1d1b",
+      "note": "Encre principale, fond du hero et du thème night. Texte blanc-casse dessus : 15,8:1."
+    },
+    {
+      "name": "marine",
+      "hex": "#0c1b33",
+      "note": "Fond alternatif (surface-alt) et respiration entre les deux univers ; broderie sur clair, emblème. Texte blanc-casse 16,2:1 ; or autorisé en texte 7,3:1."
+    },
+    {
+      "name": "blanc-casse",
+      "hex": "#f8f8f2",
+      "note": "Fond de page du thème city, texte sur fond sombre. Jamais de texte or dessus (2,2:1)."
+    },
+    {
+      "name": "or",
+      "hex": "#c5a647",
+      "note": "Broderie, filets, emblème, bouton d'achat sur fond sombre uniquement ; par touches, jamais en aplat large. Jamais texte sur fond clair."
+    },
+    {
+      "name": "terra",
+      "hex": "#963e07",
+      "note": "Accent chaud du thème city : liens, sur-titres et mot-symbole sur fond clair (6,6:1 sur blanc-casse). Jamais sur fond sombre (2,4:1 sur noir)."
+    }
+  ],
+  "themes": {
+    "city": {
+      "name": "City Club",
+      "ground": "clair",
+      "ink": "#1d1d1b",
+      "inkSoft": "#4a4a46",
+      "inkFaint": "#6a6a64",
+      "accent": "#963e07",
+      "label": "#963e07",
+      "line": "rgba(29,29,27,0.12)",
+      "lineStrong": "rgba(29,29,27,0.4)",
+      "wordmark": "#963e07",
+      "wordmarkLux": "#963e07"
+    },
+    "night": {
+      "name": "Night Shift Club",
+      "ground": "sombre",
+      "ink": "#f8f8f2",
+      "inkSoft": "#cfcfc6",
+      "inkFaint": "#a8a8a0",
+      "accent": "#c5a647",
+      "label": "#c5a647",
+      "line": "rgba(248,248,242,0.12)",
+      "lineStrong": "rgba(248,248,242,0.4)",
+      "wordmark": "#c5a647",
+      "wordmarkLux": "#f8f8f2"
+    }
+  },
+  "rules": [
+    {
+      "n": "01",
+      "title": "Le vrai d'abord",
+      "text": "La rareté doit être vraie : brodé à la demande. Aucun faux avis, aucun faux client, aucune fausse urgence, aucun prix barré, aucun code promo."
+    },
+    {
+      "n": "02",
+      "title": "Le fil se photographie, il ne se génère pas",
+      "text": "Les images générées par IA sont admises pour l'ambiance seulement ; jamais pour montrer la broderie de près, sur le site comme en publicité. Les mockups Gelato s'appellent des visuels, jamais des photos."
+    },
+    {
+      "n": "03",
+      "title": "Une collection, un thème",
+      "text": "Un contenu Night Shift Club se compose en night, un contenu City Club en city. Les collections se distinguent par la lumière et la palette, jamais par le niveau de finition."
+    }
+  ],
+  "copy": {
+    "city": [
+      "En pleine lumière.",
+      "La ville, en fil.",
+      "Brodé, pas imprimé."
+    ],
+    "nsc": [
+      "Quand le monde se tait.",
+      "L'or sur le noir.",
+      "Le quart de nuit essentiel."
+    ],
+    "signature": [
+      "La signature, au cœur.",
+      "Brodé, pas imprimé.",
+      "L'infini à fleur de peau."
+    ],
+    "detail": {
+      "city_or": "Le nom, brodé or.",
+      "city_noir": "Le phénix, fil noir.",
+      "nsc_or": "Le phénix, fil or.",
+      "signature_or": "Le phénix, fil or.",
+      "signature_noir": "Le phénix, fil noir."
+    },
+    "detail_labels": {
+      "city_or": "Lockup City Club, fil or",
+      "city_noir": "Phénix fil noir",
+      "nsc_or": "Phénix fil or",
+      "signature_or": "Phénix fil or",
+      "signature_noir": "Phénix fil noir"
+    },
+    "mentions": {
+      "product": "Visuel produit · {product} {collection}, {color}, broderie {thread}",
+      "porte": "Visuel porté · {product} {collection}, {color}, broderie {thread}",
+      "wrist": "Visuel de broderie · poignet gauche, {product} {collection}, broderie {thread}",
+      "detail_city_or": "Visuel de broderie · lockup City Club, fil or",
+      "detail_city_noir": "Visuel de broderie · phénix fil noir, poitrine et poignet gauche",
+      "detail_nsc_or": "Visuel de broderie · phénix fil or, poitrine et poignet gauche",
+      "signature": "Visuel produit · t-shirt Signature, {color}, broderie {thread}",
+      "signature_scene": "Visuel en situation · t-shirt Signature, {color}, broderie {thread}",
+      "signature_porte": "Visuel porté · t-shirt Signature, {color}, broderie {thread}",
+      "signature_col": "Détail du col · t-shirt Signature, {color}",
+      "detail_signature_or": "Visuel de broderie · phénix fil or, poitrine gauche",
+      "detail_signature_noir": "Visuel de broderie · phénix fil noir, poitrine gauche"
+    }
+  },
+  "pricing": {
+    "hoodie": 69,
+    "sweat": 59,
+    "tshirt": 41,
+    "currency": "€",
+    "shipping": "Livraison offerte",
+    "cta": "Lien en bio"
+  },
+  "signature": {
+    "collection": "Signature",
+    "product": "T-shirt Signature",
+    "price": 41,
+    "theme": "city",
+    "detailOrGround": "marine",
+    "detailNoirGround": "city",
+    "brands": {
+      "gildan": "Gildan",
+      "sols": "Sols coton bio"
+    },
+    "colors": [
+      {"color": "gildan-blanc", "label": "blanc Gildan", "brand": "gildan", "thread": "noir"},
+      {"color": "sols-vert-empire", "label": "vert empire Sols", "brand": "sols", "thread": "or"},
+      {"color": "sols-off-white", "label": "off-white Sols", "brand": "sols", "thread": "noir"},
+      {"color": "sols-noir-profond", "label": "noir profond Sols", "brand": "sols", "thread": "or"},
+      {"color": "sols-bleu-marine", "label": "bleu marine Sols", "brand": "sols", "thread": "or"},
+      {"color": "sols-beige-fonce", "label": "beige foncé Sols", "brand": "sols", "thread": "noir"},
+      {"color": "sols-vert-printemps", "label": "vert printemps Sols", "brand": "sols", "thread": "noir"}
+    ],
+    "views": 18,
+    "sceneViews": [
+      "tshirt-signature-gildan-blanc_editor1_front",
+      "tshirt-signature-gildan-blanc_person1_female_front",
+      "tshirt-signature-gildan-blanc_person2_female_front",
+      "tshirt-signature-gildan-blanc_person2_male_front"
+    ]
+  },
+  "forbidden": [
+    "streetwear",
+    "marque française",
+    "éco-responsable",
+    "L'art de se vêtir",
+    "photos",
+    "prix barré",
+    "prix imbattables",
+    "faux avis",
+    "fausse urgence",
+    "codes promo",
+    "remises",
+    "emoji",
+    "délai de livraison"
+  ],
+  "forbiddenPatterns": [
+    "streetwear",
+    "marque\\s+fran[çc]aise",
+    "[ée]co-?responsable",
+    "l['’]art\\s+de\\s+se\\s+v[êe]tir",
+    "\\bphotos?\\b",
+    "\\bprix\\s+barr[ée]s?\\b",
+    "\\bprix\\s+imbattables?\\b",
+    "\\bfaux\\s+avis\\b",
+    "\\bfausse\\s+urgence\\b",
+    "\\bcodes?\\s+promo\\b",
+    "\\bremises?\\b",
+    "\\bexp[ée]di[ée]e?s?\\b",
+    "\\bsous\\s+\\d+\\s*(?:à|-)\\s*\\d+\\s*jours?\\b",
+    "\\b\\d+\\s*(?:à|-)\\s*\\d+\\s*jours?\\b",
+    "[\\u{1F300}-\\u{1FAFF}\\u{2600}-\\u{27BF}]"
+  ],
+  "titleMaxWords": 6,
+  "preflight": [
+    {
+      "id": "theme",
+      "title": "Collection et thème",
+      "rule": "Contenu City Club en thème city (clair), Night Shift Club en thème night (sombre), Signature en thème city clair (la charte ne lui donne pas de thème propre) ; aucun mélange des collections."
+    },
+    {
+      "id": "thread",
+      "title": "Fil et coloris",
+      "rule": "Night Shift Club : fil or exclusivement (les 12 fichiers nsc-noir sont écartés) ; City Club : fil noir ou fil or, jamais de fil or sur coloris clair ; Signature : fil or sur coloris sombres (vert empire, noir profond, bleu marine), fil noir sur coloris clairs (Gildan blanc, off-white, beige foncé, vert printemps)."
+    },
+    {
+      "id": "contrast",
+      "title": "Contraste de l'encre et de l'accent",
+      "rule": "4,5:1 minimum pour le texte courant ; l'or n'est jamais texte sur fond clair"
+    },
+    {
+      "id": "copy",
+      "title": "Copie",
+      "rule": "Titre de 6 mots au plus, affichable dans la zone de texte du gabarit, aucun terme interdit (ancien slogan, photos, délais non vérifiés, emoji, streetwear…) ; carte Prix Signature : seule la ligne 41 €"
+    },
+    {
+      "id": "price",
+      "title": "Prix",
+      "rule": "Hoodie 69 €, sweat 59 €, t-shirt Signature 41 € ; aucun prix barré"
+    },
+    {
+      "id": "source",
+      "title": "Source fidèle",
+      "rule": "Visuel Gelato d'origine, aucune régénération IA"
+    },
+    {
+      "id": "modele",
+      "title": "Visuel porté",
+      "rule": "Mockup Gelato : vérifier la broderie avant diffusion (avertissement)"
+    },
+    {
+      "id": "broderie",
+      "title": "Détail broderie",
+      "rule": "Fichier de broderie du dossier, pas une photo de la pièce (avertissement)"
+    },
+    {
+      "id": "scene",
+      "title": "Visuel en situation",
+      "rule": "Visuel en situation (photo opaque) : la broderie est une illustration, contrôle visuel avant diffusion (avertissement)"
+    }
+  ],
+  "limits": [
+    "Pas d'emblème vectoriel : les quatre déclinaisons validées (or sur noir, or sur marine, marine sur clair, noir sur clair) sont absentes du dossier ; l'emblème n'est pas redessiné, la station utilise le mot-symbole « OLMO lux ».",
+    "Collection Signature : 18 visuels pour 7 t-shirts (1 Gildan blanc, 6 Sols coton bio ; 5 vues Gildan, 13 vues Sols), sources Gildan et Sols.",
+    "Visuels en situation Signature : les 4 vues Gildan entièrement opaques (editor1_front, person1_female_front, person2_female_front, person2_male_front) sont composées en bandeau éditorial ; la broderie y est une illustration, l'avertissement de contrôle visuel reste requis. Les 14 autres vues sont détachées (transparentes).",
+    "Thème Signature : la charte de juillet 2026 ne prévoit pas de thème propre ; la collection est affichée dans le thème city clair (accent terra), sans couleur hors système.",
+    "Détail Signature : le phénix fil or se compose sur fond marine (surface-alt) avec accent or pour la lisibilité de la broderie dorée ; le phénix fil noir se compose sur le fond clair city. Exception de gabarit, la collection reste en thème city clair.",
+    "Détail col Signature : editor_neck-inner (beige foncé) est une macrophotographie détachée composée en bandeau éditorial ; sa mention est « Détail du col · t-shirt Signature, {color} », sans revendiquer de broderie visible.",
+    "Périmètre des fichiers : 80 visuels dans le dossier de la station, dont 68 conformes et 12 écartés (nsc-noir).",
+    "Visuels portés : mockups Gelato (premium_model, editorial-2) dont la broderie doit être vérifiée avant diffusion ; l'avertissement du préflight ne vaut pas validation.",
+    "Fichiers de broderie : les visuels de détail viennent des fichiers de broderie du dossier, pas de photos de la pièce.",
+    "Aucune publication effectuée : la station prépare et contrôle les visuels, elle ne publie rien.",
+    "Délai de livraison non vérifié : seule la mention « Livraison offerte » est reprise, aucun délai n'est promis."
+  ]
+}
